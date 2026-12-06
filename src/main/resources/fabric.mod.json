@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "instantreload",
+	"version": "${version}",
+	"name": "Instant Reload",
+	"description": "Reloads only the parts of the game a changed resource pack actually touches, makes the Resource Packs \"Done\" button near-instant, adds /instantreload, and remembers server resource packs so you never download or enable the same one twice.",
+	"authors": [
+		"Instant Reload contributors"
+	],
+	"contact": {
+		"sources": "https://example.invalid/instantreload"
+	},
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"preLaunch": [
+			"dev.instantreload.InstantReloadPreLaunch"
+		],
+		"client": [
+			"dev.instantreload.InstantReloadMod"
+		]
+	},
+	"mixins": [
+		{
+			"config": "instantreload.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

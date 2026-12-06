@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "dev.instantreload.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ClientCommonPacketListenerImplMixin",
+		"OptionsMixin",
+		"SimpleReloadInstanceMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
